@@ -1,4 +1,7 @@
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=blrain3&theme=default" alt="Most commit language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=blrain3&theme=default" alt="Repos per language" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/blrain3/blrain3/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/blrain3/blrain3/output/pacman-contribution-graph.svg" />
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/blrain3/blrain3/output/pacman-contribution-graph.svg" />
+  </picture>
 </p>
